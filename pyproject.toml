@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fdgrapher"
+version = "0.2.0"
+description = "Frame and Discourse Grapher: word embedding clusters as semantic frame elements in CWB corpora"
+readme = "Readme.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Tim Feldmüller"}]
+classifiers = ["License :: OSI Approved :: MIT License"]
+dependencies = [
+    "gensim",
+    "numpy",
+    "pandas",
+    "scikit-learn>=1.2",
+]
+
+[project.optional-dependencies]
+twec = ["twec @ git+https://github.com/valedica/twec@72117368a1a08d8a046848b365be24a84b87ad6e"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
