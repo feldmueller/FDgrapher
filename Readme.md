@@ -93,5 +93,3 @@ FDgrapher uses, but does not include or distribute, the following software and d
 | future | LGPL (≥ 2.1) | parallel processing in the example |
 | [Corpus Workbench](https://cwb.sourceforge.io), [pandoc](https://pandoc.org) | GPL | external command-line tools |
 | GermaParl v1.0.6 | CC BY 4.0 | example corpus |
-
-Models, annotated corpora and FDgraphs derived from a corpus are subject to that corpus's terms: results based on GermaParl may be shared with attribution (CC BY 4.0); results based on copyrighted corpora (e.g. newspaper texts) usually may not be redistributed.
