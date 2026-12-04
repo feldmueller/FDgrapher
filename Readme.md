@@ -82,7 +82,6 @@ FDgrapher uses, but does not include or distribute, the following software and d
 | Component | Licence | Used for |
 |---|---|---|
 | numpy, scipy, pandas, scikit-learn, Jupyter | BSD-3-Clause | Python part |
-| matplotlib | Matplotlib licence (PSF-based) | `explore_models.ipynb` |
 | [TWEC](https://github.com/valedica/twec) | MIT | training aligned word embeddings |
 | gensim and the [gensim fork](https://github.com/valedica/gensim) used by TWEC | LGPL-2.1 | word embeddings |
 | smart_open | MIT | dependency of gensim |
