@@ -39,7 +39,7 @@ def train_twec(slice_paths, compass_path, model_dir, size=200, window=6, workers
     """Train a TWEC compass and one aligned model per slice text.
 
     Requires the ``twec`` package. Further keyword arguments go to ``TWEC``,
-    e.g. ``siter``/``diter`` (epochs of compass/slices, default 10).
+    e.g. ``siter``/``diter`` (epochs of compass/slices, default 5).
     Models are saved as ``model_dir/<meta>.model``.
     Returns ``{meta: model path}`` including ``"compass"``.
     """
